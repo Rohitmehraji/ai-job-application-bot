@@ -1,0 +1,3 @@
+python-jobspy==1.1.82
+anthropic>=0.25.0
+playwright>=1.44.0
